@@ -204,7 +204,7 @@
               <label for="nama_reseller">Nama Reseller</label>
 
               <input
-                type="email"
+                type="text"
                 id="nama_reseller"
                 name="nama_reseller"
                 placeholder="Masukkan nama orang atau nama toko"
@@ -246,7 +246,7 @@
                 type="text"
                 id="kode_unik_pendaftaran"
                 name="kode_unik"
-                placeholder="Masukkan Kode unik"
+                placeholder="Masukkan Kode unik gabungan huruf dan angka sebanyak 4"
                 required
               />
 
@@ -259,9 +259,10 @@
           </section>
         </div>
       </div>
+
       <section id="Verifikasi-Reseller">
         <h2>Verivikasi Reseller</h2>
-        <form action="/simpan-pesanan" method="post">
+        <form id="formVerifikasiReseller">
           <label for="nama_reseller_verifikasi">Nama Reseller</label>
           <input
             type="text"
@@ -288,21 +289,34 @@
       <section id="Pesanan-Produk">
         <h2>Pemesanan Produk</h2>
 
-        <form action="/simpan-pesanan" method="post">
+        <form id="formPesananProduk" action="/simpan-pesanan" method="post">
           <label>Pilih Kategori Produk</label>
 
           <label>
-            <input type="checkbox" name="kategori[]" value="olahraga" />
+            <input
+              type="checkbox"
+              name="kategori[]"
+              value="olahraga"
+              disabled
+            />
+
             Olahraga
           </label>
 
           <label>
-            <input type="checkbox" name="kategori[]" value="layangan" />
+            <input
+              type="checkbox"
+              name="kategori[]"
+              value="layangan"
+              disabled
+            />
+
             Layangan
           </label>
 
           <label>
-            <input type="checkbox" name="kategori[]" value="pancing" />
+            <input type="checkbox" name="kategori[]" value="pancing" disabled />
+
             Pancing
           </label>
 
@@ -313,9 +327,10 @@
             name="pesanan_prodak"
             placeholder="Tuliskan produk dan jumlah yang ingin dipesan"
             rows="4"
+            disabled
           ></textarea>
 
-          <button type="submit">Kirim Pesanan</button>
+          <button type="submit" disabled>Kirim Pesanan</button>
         </form>
       </section>
       <fieldset>
